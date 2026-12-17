@@ -1,31 +1,36 @@
-<h1>👋 &nbsp;Olá, eu sou o Fabian, um desenvolvedor full stack apaixonado pelo que faz!</h1>
+<h1>Fabian Henrick</h1>
+
 <p align="center">
-<a href="https://instagram.com/hendrikozinho"><img src="https://img.shields.io/badge/-@hendrikozinho_-E4405F?style=flat-square&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/fabian-henrick-55804b134"><img src="https://img.shields.io/badge/-Fabian%20Henrick-0077B5?style=flat-square&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:fabianhenrick@gmail.com"><img src="https://img.shields.io/badge/-fabianhenrick@gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
+<a href="https://fabianhenrick.github.io"><img src="https://img.shields.io/badge/-Portf%C3%B3lio-111111?style=flat&logo=githubpages&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/fabianhenrick/"><img src="https://img.shields.io/badge/-Fabian%20Henrick-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
+<a href="mailto:fabianhenrick@gmail.com"><img src="https://img.shields.io/badge/-fabianhenrick@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
+</p>
 
-<h2> 👨🏻‍💻 &nbsp;About Me </h2>
+**Desenvolvedor Full-Stack · São Paulo, SP**
 
-- 👨🏻‍💻 &nbsp; Eu tive meu primeiro contato com linhas de código aos 16 anos de idade, quando queria criar um servidor privado do jogo que eu amava na época, que se chamava Minecraft. Depois de muita pesquisa eu consegui, finalmente, colocá-lo online, e neste momento eu tive uma sensação mágica, que me lembro até hoje. Eu percebi que podia customizá-lo da maneira que eu quisesse, apenas escrevendo linhas de código — e isso me fascinava profundamente. Desde então, eu decidi que eu queria fazer isso na minha vida — eu queria ser um programador.
-- 🚀 &nbsp; Atualmente, tenho como foco principal da minha carreira  migração para a área de desenvolvimento web e mobile. Utilizo a stack JavaScript (Node, React & React Native) para desenvolver em ambas as frentes.
-- 🏎 &nbsp; Sou apaixonado por Mangás e Animes, e costumo jogar no meu tempo livre.
+Desenvolvo e mantenho sistemas corporativos em uma rede de varejo com dezenas de lojas, do modelo de dados à implantação, e atuo em paralelo no suporte de TI N1/N2. Boa parte dos requisitos dos sistemas que desenvolvo nasce da própria operação de suporte.
 
-<h2> 🛠 &nbsp;Tech Stack</h2>
-<h3>💻 &nbsp;Front-end:</h3>
+### Sistemas em produção (2026)
 
-![HTML](https://img.shields.io/badge/-HTML-333333?style=flat&logo=HTML5)
-![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript&logoColor=2D79C7)
-![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-![React](https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react)
+- **Portal TI** · plataforma de operações de TI: monitoramento de links e firewalls via SNMP, painéis de NOC, inventário de ativos, licenças e fluxo de admissão Gestor → RH → TI. 37 módulos, autor único.
+- **Portal FCA** · gestão de resultados pela metodologia Fato, Causa e Ação, com IA generativa sob validação (saída estruturada com Zod, Ollama local ou Claude API, aprovação humana).
+- **Service Desk** · atendimento via WhatsApp com bot de fluxo visual, workspace em tempo real (WebSocket), SLA e PWA. Coautoria.
+- **Provisioner** · aplicação desktop (Electron + PowerShell) para provisionar estações Windows por perfil de setor, com ingresso no domínio e instalação silenciosa.
 
-<h3>⚙️ &nbsp;Back-end e banco de dados:</h3>
+Os sistemas são internos e o código não é público. Estudos de caso com telas anonimizadas estão no [portfólio](https://fabianhenrick.github.io).
 
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
+### Stack
 
-<h2>🚀 &nbsp;Um pouco mais sobre o meu perfil</h2>
+![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-333333?style=flat&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/-Fastify-333333?style=flat&logo=fastify&logoColor=white) ![Prisma](https://img.shields.io/badge/-Prisma-333333?style=flat&logo=prisma&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-333333?style=flat&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-333333?style=flat&logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-333333?style=flat&logo=supabase&logoColor=white) ![Playwright](https://img.shields.io/badge/-Playwright-333333?style=flat&logo=playwright&logoColor=white) ![Electron](https://img.shields.io/badge/-Electron-333333?style=flat&logo=electron&logoColor=white)
+![Active Directory](https://img.shields.io/badge/-Active%20Directory-333333?style=flat&logo=microsoft&logoColor=white) ![PowerShell](https://img.shields.io/badge/-PowerShell-333333?style=flat&logo=powershell&logoColor=white) ![Claude API](https://img.shields.io/badge/-Claude%20API-333333?style=flat&logo=anthropic&logoColor=white) ![Ollama](https://img.shields.io/badge/-Ollama-333333?style=flat&logo=ollama&logoColor=white)
 
-![Fabian Henrick's GitHub Stats](https://github-readme-stats.vercel.app/api?username=fabianhenrick&show_icons=true&theme=dracula)
+### IA no desenvolvimento
+
+Uso Claude Code e MCP com especificação antes da geração de código, instruções de repositório (CLAUDE.md) e revisão em diff. Meu portfólio também está disponível como servidor MCP somente leitura:
+
+```
+claude mcp add --transport http fabian-henrick https://fabian-henrick-mcp.vercel.app/mcp
+```
+
+Disponível para vagas de desenvolvedor full-stack, front-end (React/Next.js) ou back-end (Node.js), presencial, híbrido ou remoto.
